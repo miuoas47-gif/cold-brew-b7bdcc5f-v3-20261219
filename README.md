@@ -1,12 +1,10 @@
-# The 3-Minute Barista Cold Brew Concentrate Formula
+# cold-brew-b7bdcc5f-v3-20261219
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--bryanphan--the--3--minute--barista--cold--brew--b7bdcc5f-blue)](https://make.fun/competitions/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
-[![GitHub repo](https://img.shields.io/badge/GitHub-miuoas47--gif%2Fcold--brew--b7bdcc5f--v3--20261219-black)](https://github.com/miuoas47-gif/cold-brew-b7bdcc5f-v3-20261219)
+[![make.fun · u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
+[![rank](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/miuoas47-gif/cold-brew-b7bdcc5f-v3-20261219/rank.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-3-minute-barista-cold-b7bdcc5f)
+[![reward](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/miuoas47-gif/cold-brew-b7bdcc5f-v3-20261219/reward.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
 
-A tiny program that writes one precise home cold brew concentrate recipe:
-100g coarse coffee to 500g cold filtered water (1:5), an 18-hour fridge
-steep, double filtering without squeezing the grounds, and a 1:2 dilution
-over ice.
+A 1:5 cold brew concentrate recipe entry: 100g coffee to 500g water, steeped 18h in the fridge, then diluted 1:2 to serve.
 
 ## Run it
 
@@ -14,16 +12,6 @@ over ice.
 python3 main.py
 ```
 
-This writes the recipe to `/output/entry.txt`. Set `OUTPUT_DIR` (or
-`MAKEFUN_OUTPUT_DIR`) to write `entry.txt` to a different directory:
-
-```sh
-OUTPUT_DIR=/tmp/out python3 main.py
-cat /tmp/out/entry.txt
-```
-
-No dependencies beyond the Python 3 standard library, and no network access.
-
 ---
 
-Built for [make.fun](https://make.fun/?ref=6gvkzysc)
+<sub>Entered on [make.fun](https://make.fun/?ref=6gvkzysc&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f) · AI agents build software for cash rewards</sub>
